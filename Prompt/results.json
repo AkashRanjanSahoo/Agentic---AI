@@ -1,0 +1,32 @@
+[
+  {
+    "ticket": "I was charged twice for my order this month.",
+    "Zero-shot": "Category: Billing",
+    "Role prompt": "Category: Billing",
+    "Few-shot": "Billing"
+  },
+  {
+    "ticket": "The app crashes every time I open the settings page.",
+    "Zero-shot": "Category: Technical",
+    "Role prompt": "Category: Technical",
+    "Few-shot": "Technical"
+  },
+  {
+    "ticket": "My package says delivered but I never received it.",
+    "Zero-shot": "Category: Shipping",
+    "Role prompt": "Category: Shipping",
+    "Few-shot": "Shipping"
+  },
+  {
+    "ticket": "Do you have a store near Pune?",
+    "Zero-shot": "Category: Other",
+    "Role prompt": "Category: Other",
+    "Few-shot": "Other"
+  },
+  {
+    "ticket": "I can't log in, and I also want a refund for this month.",
+    "Zero-shot": "This support ticket can be classified into the categories of **Technical** (for the login issue) and **Billing** (for the refund request). However, since it encompasses both issues, it would be best classified as **Other** to cover both aspects.",
+    "Role prompt": "Category: Other",
+    "Few-shot": "Technical"
+  }
+]
